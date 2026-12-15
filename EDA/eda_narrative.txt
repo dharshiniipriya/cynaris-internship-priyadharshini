@@ -1,0 +1,13 @@
+# Exploratory Data Analysis (EDA) – Indian Cities Dataset
+
+The Indian Cities dataset contains 791 records and 4 columns: City, State, Latitude, and Longitude. The dataset provides geographical information about different cities in India.
+
+During the analysis, I used `df.describe()`, `df.info()`, and `df.isnull().sum()` to understand the dataset. There are no missing values in any column. The dataset contains 770 unique city names and 32 unique state or territory labels. Maharashtra has the highest number of city records, with 116 entries, followed by Uttar Pradesh with 88 entries.
+
+The distribution analysis helps understand the spread of latitude and longitude values. The correlation heatmap shows a weak positive correlation of approximately 0.14 between latitude and longitude.
+
+Some suspicious observations were identified. There are 3 exact duplicate records, and some city names appear more than once. Some repeated city names belong to different states, while others have slightly different geographical coordinates.
+
+To improve data quality, exact duplicate records should be removed after verification. Repeated city names should be checked using both city and state information. Finally, geographical coordinates should be validated to ensure accuracy.
+
+Overall, the dataset is useful for understanding the geographical distribution of Indian cities.

@@ -30,3 +30,11 @@ Missing values were handled, numerical features were scaled, and categorical fea
 ## Conclusion
 
 The end-to-end preprocessing pipeline successfully transformed the sample dataset into a machine-learning-ready format.
+
+## Execution Results
+
+- Total records processed: 6
+- Numerical columns: Age and Salary
+- Categorical column: City
+- Missing values handled successfully.
+- Preprocessed output generated successfully.
